@@ -1,0 +1,61 @@
+# config.example.yml
+#
+# Copy this to config.yml (which is git-ignored) and fill in only the modules you use.
+# Your agent edits this with you during setup. Keys never leave your machine.
+
+# The four planes are conventional and need no paths here: vault/ (knowledge, the markdown you
+# sync and back up), modules/ (capability), governance/ (rules), store/ (the data plane: local
+# SQLite, kept local and never synced live, because a syncing service corrupts an open database).
+# The live .db files are git-ignored, but a hand-entered store is source of truth: back it up as a
+# committed text .dump (see modules/backup.md). Only pulled and derived stores truly rebuild.
+
+modules:
+  # Turn a module on by adding its block. Leave the rest out.
+
+  # semantic:
+  #   file: "governance/semantic.yml"   # governed metric + period definitions (Apache Ossie shape);
+  #                                     # lives in the governance plane, hand-authored and backed up
+
+  # gmail:
+  #   account: you@example.com
+  #   # OAuth is set up interactively; no password ever goes here.
+
+  # calendar:
+  #   account: you@example.com
+
+  # repos:
+  #   host: github.com
+  #   token_env: REPOS_TOKEN   # name of an environment variable, not the token itself
+
+  # health:
+  #   source: ""      # e.g. the export or API your device offers
+
+  # finance:
+  #   aggregator_key_env: FINANCE_KEY   # name of an environment variable, not the key itself
+
+  # location:
+  #   source: ""
+
+  # meetings:
+  #   transcripts_dir: "Inbox/transcripts"
+
+  # messages:
+  #   source: ""      # e.g. path to a local iMessage database, or a WhatsApp export
+
+  # music:
+  #   scrobbler_key_env: LASTFM_KEY   # name of an environment variable, not the key itself
+
+  # screentime:
+  #   source: ""      # e.g. an exported Screen Time database
+
+  # browse:
+  #   source: ""      # e.g. path to your browser's local history file
+
+  # research:
+  #   zotero_user_id: ""
+  #   api_key_env: ZOTERO_API_KEY   # name of an environment variable, not the key itself
+
+  # remote:
+  #   tailnet: ""     # your Tailscale tailnet name
+
+# Secrets are read from environment variables named above, never stored in this file.

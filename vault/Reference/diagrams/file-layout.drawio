@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio" version="30.2.6">
+  <diagram name="file-layout">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t" value="The Almanac - where everything lives" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1720" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Four planes. One home for every file." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="1720" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="claude" value="CLAUDE.md  &#183;  the standing brief" style="rounded=1;html=0;fillColor=#eef2f7;strokeColor=#8aa9c9;fontSize=11;fontColor=#333333;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="450" y="84" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="config" value="config.yml  &#183;  keys, git-ignored" style="rounded=1;html=0;fillColor=#eef2f7;strokeColor=#8aa9c9;fontSize=11;fontColor=#333333;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="740" y="84" width="260" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- PLANE 1: KNOWLEDGE = vault/ -->
+        <mxCell id="knowledge" value="KNOWLEDGE  &#183;  vault/" style="swimlane;startSize=32;html=0;fillColor=#f6fbf5;strokeColor=#82b366;fontColor=#3d6b33;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="320" height="362" as="geometry" />
+        </mxCell>
+        <mxCell id="k_sub" value="markdown  &#183;  backed up  &#183;  tool-agnostic" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=2;fontColor=#777777;" vertex="1" parent="knowledge">
+          <mxGeometry x="12" y="38" width="296" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="k_daily" value="Daily/  &#183;  one note per day" style="rounded=1;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontColor=#1f3a57;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="knowledge">
+          <mxGeometry x="12" y="60" width="296" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="k_entities" value="Entities/  &#183;  the nouns:&#xa;people, projects, places, concepts" style="rounded=1;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontColor=#1f3a57;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="knowledge">
+          <mxGeometry x="12" y="114" width="296" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="k_reference" value="Reference/  &#183;  durable notes: guides, specs" style="swimlane;startSize=28;html=0;fillColor=#f7faff;strokeColor=#6c8ebf;fontColor=#2f5277;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;" vertex="1" parent="knowledge">
+          <mxGeometry x="12" y="168" width="296" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="r_diagrams" value="diagrams/  &#183;  diagram source&#xa;(.drawio) next to its exported .svg" style="rounded=1;html=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=11;fontColor=#7a611f;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="k_reference">
+          <mxGeometry x="12" y="34" width="272" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="k_inbox" value="Inbox/  &#183;  staging, promoted&#xa;to its home: never permanent" style="rounded=1;html=0;fillColor=#eaf1fb;strokeColor=#6c8ebf;dashed=1;fontSize=11;fontColor=#1f3a57;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="knowledge">
+          <mxGeometry x="12" y="290" width="296" height="46" as="geometry" />
+        </mxCell>
+
+        <!-- PLANE 2: CAPABILITY = modules/ -->
+        <mxCell id="capability" value="CAPABILITY  &#183;  modules/" style="swimlane;startSize=32;html=0;fillColor=#fff8f0;strokeColor=#d79b00;fontColor=#7a4f00;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="390" y="140" width="320" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sub" value="the extendable unit  &#183;  one&#xa;self-contained folder per module" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=2;fontColor=#777777;" vertex="1" parent="capability">
+          <mxGeometry x="12" y="30" width="296" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c_gmail" value="gmail/&#xa;adapter code + blueprint card +&#xa;its /skill, together" style="rounded=1;html=0;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontColor=#7a4f00;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="capability">
+          <mxGeometry x="12" y="64" width="296" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c_finance" value="finance/&#xa;adapter code + blueprint card +&#xa;its /skill, together" style="rounded=1;html=0;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontColor=#7a4f00;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="capability">
+          <mxGeometry x="12" y="142" width="296" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c_coach" value="coach/&#xa;adapter code + blueprint card +&#xa;its /skill, together" style="rounded=1;html=0;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontColor=#7a4f00;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="capability">
+          <mxGeometry x="12" y="220" width="296" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c_note" value="add a capability = add one folder" style="rounded=1;html=0;fillColor=#f8f8f8;strokeColor=#cccccc;dashed=1;fontSize=11;fontStyle=2;fontColor=#555555;align=center;verticalAlign=middle;" vertex="1" parent="capability">
+          <mxGeometry x="12" y="298" width="296" height="46" as="geometry" />
+        </mxCell>
+
+        <!-- PLANE 3: GOVERNANCE = governance/ -->
+        <mxCell id="governance" value="GOVERNANCE  &#183;  governance/" style="swimlane;startSize=32;html=0;fillColor=#eeeeee;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="740" y="140" width="320" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="g_sub" value="cross-cutting rules + bridges" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=2;fontColor=#777777;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="38" width="296" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="g_semantic" value="semantic  &#183;  what the data&#xa;means: metrics, periods + the&#xa;module contract/format" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="64" width="296" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g_principles" value="principles  &#183;  how the agent behaves" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="132" width="296" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="g_verbs" value="verbs/  &#183;  the bridges:&#xa;cross-module processes +&#xa;composition recipes (e.g. process-day)" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="186" width="296" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="g_aesthetic" value="aesthetic  &#183;  the visual design&#xa;system: shared tokens, style guide" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="264" width="296" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="r_decisions" value="decisions/  &#183;  ADRs: one per&#xa;load-bearing decision + a&#xa;registry index" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="governance">
+          <mxGeometry x="12" y="328" width="296" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- PLANE 4: DATA = store/ (set apart) -->
+        <mxCell id="data" value="DATA  &#183;  store/" style="swimlane;startSize=32;html=0;fillColor=#fafafa;strokeColor=#999999;dashed=1;fontColor=#444444;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="140" width="320" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sub" value="not synced  &#183;  a live DB does not&#xa;belong in a file-syncing service" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=2;fontColor=#777777;" vertex="1" parent="data">
+          <mxGeometry x="12" y="38" width="296" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d_store" value="one .db per Signal module&#xa;local SQLite, kept local only" style="shape=cylinder3;html=0;fillColor=#eeeeee;strokeColor=#777777;fontColor=#333333;fontSize=11;verticalAlign=middle;align=center;" vertex="1" parent="data">
+          <mxGeometry x="40" y="84" width="240" height="130" as="geometry" />
+        </mxCell>
+
+        <!-- PEER (not a plane): repos/ - set apart from the four planes with a gap + a distinct plain-box, dashed, neutral style -->
+        <mxCell id="repos" value="repos/  &#183;  a PEER, not a plane&#xa;&#xa;your project code, one folder&#xa;per project&#xa;knowledge joined via&#xa;vault/Entities/Projects/" style="rounded=1;html=0;fillColor=#f9f9f9;strokeColor=#999999;dashed=1;fontSize=11;fontColor=#555555;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="190" width="260" height="150" as="geometry" />
+        </mxCell>
+
+        <!-- BASE (not a plane): core/ - a root folder beside the four planes, the shared base every module sits on; styled like the root-level CLAUDE.md / config.yml boxes -->
+        <mxCell id="core" value="core/  &#183;  the shared BASE, not a plane&#xa;&#xa;data model, week math, entity lookup,&#xa;adapter contract: the base every&#xa;module sits on, owned by none&#xa;&#xa;never at the bare root, never inside a&#xa;module; it emerges as you build" style="rounded=1;html=0;fillColor=#eef2f7;strokeColor=#8aa9c9;strokeWidth=2;fontSize=11;fontColor=#333333;align=left;spacingLeft=14;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="380" width="260" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="foot" value="one artifact, one home: extend by adding a module folder or a governance file, never by dropping something at the root." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="1720" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

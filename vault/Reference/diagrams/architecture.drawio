@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio" version="30.2.6">
+  <diagram name="architecture">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="The Almanac Field Guide: how it assembles" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="four contracts every module can fill &#183; SIGNAL data in &#183; SURFACE view out to you &#183; ACTION effect out to the world &#183; GOVERNANCE under it all&#xa;what each module does. (Its companion, file-layout, shows where each file lives.)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=2;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="48" width="1120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="you" value="You: hand this repo to Claude Code&#xa;&quot;set me up: git, GitHub, all of it&quot;" style="rounded=1;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="440" y="100" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="setup" value="SETUP.md&#xa;the brief Claude executes:&#xa;interview, build, verify" style="rounded=1;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="440" y="168" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="core" value="THE CORE&#xa;one folder you own, all open files&#xa;CLAUDE.md &#183; the brief&#xa;vault/ &#183; the knowledge plane:&#xa;Daily &#183; Entities &#183; Reference &#183; Inbox&#xa;config.yml &#183; keys, git-ignored&#xa;the other three planes&#xa;(modules/, governance/, store/)&#xa;grow as you add modules&#xa;ask it anything in plain English" style="rounded=1;html=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=0;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="440" y="242" width="320" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="signals" value="SIGNAL &#183; data in&#xa;owns a store, lands data in it&#xa;(a connected feed or by hand)&#xa;&#xa;gmail &#183; calendar &#183; tasks&#xa;writing &#183; health &#183; location&#xa;finance &#183; meetings &#183; messages&#xa;music &#183; screentime &#183; browse&#xa;coach &#183; bookshelf &#183; research&#xa;home-inventory &#183; wardrobe &#183; repos" style="rounded=1;html=0;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="242" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="surfaces" value="SURFACE &#183; view out, to you&#xa;reads the stores, shows&#xa;your vault, owns no data&#xa;&#xa;notes &#183; web &#183; datasette &#183;&#xa;remote (Tailscale) &#183; diagrams" style="rounded=1;html=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="860" y="242" width="300" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="action" value="ACTION &#183; effect out, to the world&#xa;draft/send an email, create an event,&#xa;add a task, publish a post&#xa;rides on gmail &#183; calendar &#183;&#xa;tasks &#183; writing &#183; repos&#xa;and records the result back to a store&#xa;irreversible: the agent proposes,&#xa;you confirm" style="rounded=1;html=0;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="860" y="354" width="300" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="world" value="the world&#xa;an email sent &#183; an event created&#xa;a task added &#183; a post published" style="rounded=1;html=0;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#333333;fontSize=11;dashed=1;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="860" y="534" width="300" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="a module can play more than one role:&#xa;email is a Signal + an Action" style="rounded=1;html=0;fillColor=#f8f8f8;strokeColor=#cccccc;fontSize=11;fontStyle=2;fontColor=#555555;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="860" y="706" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="gov" value="GOVERNANCE &#183; under it all" style="swimlane;startSize=32;html=0;fillColor=#eeeeee;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="488" width="720" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_subtitle" value="read before the agent acts &#183; governs meaning, structure &amp; rules &#183; mutates nothing you own" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=2;fontColor=#666666;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="36" width="696" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_datalabel" value="DATA &#183; how every module is structured and connected" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#444444;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="58" width="696" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_sem" value="semantic&#xa;shape &amp; meaning inside&#xa;each module" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="80" width="224" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_noun" value="nouns&#xa;the entities &amp; the links&#xa;between them" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="248" y="80" width="224" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_verb" value="verbs&#xa;the bridges&#xa;between modules" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="484" y="80" width="224" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_metalabel" value="META &#183; why it is shaped this way, and how the agent behaves" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#444444;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="144" width="696" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="meta_dec" value="decisions&#xa;each load-bearing choice recorded,&#xa;with a dated stopping rule" style="rounded=1;html=0;fillColor=#f4f4f4;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="166" width="342" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="meta_pri" value="principles&#xa;the agent's operating rules, enforced&#xa;by a mechanism where it can be" style="rounded=1;html=0;fillColor=#f4f4f4;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="366" y="166" width="342" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_apprlabel" value="APPEARANCE &#183; how it looks" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#444444;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="234" width="696" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_aesthetic" value="aesthetic&#xa;the visual design system every surface and diagram reads before rendering" style="rounded=1;html=0;fillColor=#ffffff;strokeColor=#666666;fontColor=#333333;fontSize=11;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="256" width="696" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="gov_fresh" value="freshness &#183; a standing check that the signals keep arriving" style="rounded=1;html=0;fillColor=#f4f4f4;strokeColor=#666666;fontColor=#333333;fontSize=11;fontStyle=2;verticalAlign=middle;" vertex="1" parent="gov">
+          <mxGeometry x="12" y="320" width="696" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="you" target="setup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="builds" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="setup" target="core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="data in" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="signals" target="core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="view out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="core" target="surfaces">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_act" value="effect out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="core" target="action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_writeback" value="records the result back" style="rounded=1;curved=1;html=0;strokeColor=#9673a6;strokeWidth=2;fontColor=#6a4a86;labelBackgroundColor=#ffffff;fontSize=10;endArrow=classic;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.92;entryDx=0;entryDy=0;" edge="1" parent="1" source="action" target="core">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="812" y="496" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_world" value="to the world" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="action" target="world">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_you" value="shows you your vault" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;dashed=1;strokeColor=#999999;fontColor=#666666;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="surfaces" target="you">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gov" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;startArrow=none;endArrow=none;dashed=1;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="core" target="gov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

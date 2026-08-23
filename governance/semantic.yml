@@ -1,0 +1,56 @@
+# semantic.yml - the governed data dictionary for your almanac
+#
+# One place that says what your metrics MEAN, how they aggregate, and what window they cover, so
+# every session answers "how much did I spend this week" the same way instead of re-deriving it and
+# drifting. This is the almanac's semantic layer, kept as a small file you own: no runtime, no
+# service. Your agent reads it before answering any counted/filtered question and writes the same
+# definition back here when you settle one.
+#
+# It is written in the shape of Apache Ossie (https://ossie.apache.org/), the open standard for
+# semantic metadata: datasets, fields, dimensions, and metrics. Staying close to that shape keeps
+# the file portable and lets it graduate into the full `semantic` module (real governance, and a
+# path into any Ossie-aware tool) without a rewrite.
+#
+# This is a starter. Your agent tailors it with you, one table at a time, as modules land data.
+
+version: 1
+
+# A dimension is a way of slicing. The most important one to pin down is TIME: a period with no
+# stated boundaries is where numbers quietly lie.
+dimensions:
+  week:
+    description: A calendar week.
+    grain: week
+    week_start: monday          # Mon-Sun, ALWAYS. Never a trailing 7 days reported as "the week".
+  month:
+    description: A calendar month.
+    grain: month
+
+# A dataset points at one store table (one module, one table) and declares the fields worth naming.
+datasets:
+  # Example: a transactions table written by the `finance` module.
+  transactions:
+    table: finance.transactions  # store table this dataset reads
+    description: One row per posted transaction.
+    fields:
+      amount: { type: number, description: Signed amount; negative is spend. }
+      category: { type: string, description: The spend category. }
+      posted_at: { type: date, description: When it posted. }
+
+# A metric is a named, governed number: its aggregation and its default period, defined ONCE.
+metrics:
+  # Worked example, not a rule: this is a real correction, settled once (dining spend must
+  # resolve Mon-Sun, never a trailing 7 days) and written down the moment it was settled. Copy
+  # the pattern, not the metric: yours will be a different table and a different mistake.
+  dining_spend:
+    dataset: transactions
+    description: Money spent on dining.
+    agg: sum
+    expression: -amount            # spend is negative amount, so negate to report a positive figure
+    filter: category = 'dining'
+    default_period: week           # "dining spend this week" resolves through the `week` dimension
+    ai_context: >
+      Report as a positive dollar figure over the named period. If no period is given, use the
+      current Monday-to-Sunday week, not a trailing 7 days.
+
+# Add a dataset + its metrics as each module lands a table. Keep every metric's period explicit.

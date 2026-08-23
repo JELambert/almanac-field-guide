@@ -1,0 +1,34 @@
+# Your secrets and personal config, never committed
+config.yml
+.env
+*.key
+
+# Your actual vault content, if you build it inside this repo (but keep the skeleton's
+# placeholder README in each empty plane so the shape ships).
+vault/Daily/*
+!vault/Daily/README.md
+vault/Entities/*
+!vault/Entities/README.md
+vault/Inbox/*
+!vault/Inbox/README.md
+
+# Your project code: your repos live here, but they are their own git repos, not committed to this one.
+repos/*
+!repos/README.md
+
+# Your local data store: the live SQLite databases, kept out of git because an open .db is scratch,
+# not because it is disposable. Pulled and derived stores rebuild; a hand-entered store is source of
+# truth and must be backed up as a committed text .dump kept where you back things up (the vault),
+# never here (see modules/backup.md).
+# semantic.yml is NOT here; it lives in governance/, hand-authored and backed up.
+store/*
+!store/README.md
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor junk
+.DS_Store
+.obsidian/workspace*
+__pycache__/
+*.pyc
