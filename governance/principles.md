@@ -57,6 +57,20 @@ system's seed.
   root peer of the four planes, never a plane of its own. Every project also gets a vault entity,
   `Entities/Projects/<name>.md`, as its knowledge hub (what it is, who is involved, the decisions);
   the `repos` module is what keeps the two joined.
+- **Treat always-loaded context as a budget, not free storage.** Anything injected into every
+  session (a memory index, an always-loaded brief) is a token tax paid on every turn, and it
+  competes with the live task for the same finite attention; more context is not monotonically
+  better (accuracy degrades as the window fills). So keep the always-loaded tier a small **router**
+  and put the **detail** one tier down, disclosed on demand: a memory line is a "read when X, see
+  <the note>" pointer, and the note in `Reference/` carries the runbook. When you learn something
+  durable, search first and prefer to update an existing note or write nothing over adding a
+  duplicate; store the delta and a pointer, not a second copy, so one fact has one home. Capture and
+  curation are different jobs: whatever drains new learnings must also compact (dedup, migrate fat
+  detail down a tier, demote what is stale, reconcile contradictions toward the newest and toward
+  what I stated over what you inferred), never silently dropping a durable fact. Give the always-
+  loaded tier a stated cap and, where you can, a measure that makes going over it visible, the way
+  the em-dash hook makes a wish into a rule: a budget nothing measures is the one that quietly
+  drifts.
 
 ## Never, without asking me first
 
