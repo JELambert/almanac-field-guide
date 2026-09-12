@@ -142,7 +142,7 @@ never left half-built.
 |---|---|---|---|
 | `gmail` | Your email, searchable and summarizable alongside everything else | acts (draft/send) | Google account |
 | `calendar` | Your schedule woven into daily notes | acts (create events) | Google account |
-| `tasks` | Action items captured from everything else, in one place | acts (create/complete) | a task app (optional) |
+| `tasks` | Action items captured from everything else, in one place (a markdown list, or a task app / git-forge project board if you name one) | acts (create/complete) | a task app (optional) |
 | `writing` | A place to draft long-form work, with your record as raw material | acts (publish) | nothing (a publish target is optional) |
 | `repos` | Your project code, tracked and reachable, with git-host auth set up once and each project joined to its notes | acts (git/GitHub) | a git-host account (GitHub) + a token or SSH key |
 | `health` | Sleep, activity, and readiness as daily signals | | a health data source |
