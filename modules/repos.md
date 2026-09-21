@@ -4,7 +4,10 @@
 > repos tracked and reachable, and each one joined to its notes in the vault. A Signal (it tracks
 > your projects) and an Action (it runs gated git and GitHub operations).
 
-**Contract:** Signal + Action (it tracks your projects in a store of its own, and runs gated git and GitHub operations)
+**Contract:** fundamentally a peer folder (external code beside the four planes), with an **optional**
+Signal + Action layer on top (a tracking store, and gated git and GitHub operations). The bare
+peer-folder shape is the lean default; the store and the actions are worth building only if keeping
+repo status by hand becomes a real recurring need.
 **You provide:** a git-host account (GitHub by default; any host works), and a token or SSH key.
 **Depends on:** core only (it uses the git the core already set up). Pairs with `nouns`, since each
 project is an entity.
@@ -45,3 +48,10 @@ working on and what has gone stale, or draft a commit or PR for your review.
   by the agent and done by you. No project is ever pushed or published on its own.
 - A project's knowledge (people, decisions, emails) belongs in its vault entity; the repo holds only
   the code. One join, and one home for each.
+- `repos/` is also where a co-authored piece of **writing** lives once it graduates from a solo vault
+  draft (see the `writing` module): the manuscript becomes a `repos/<slug>/` peer for the duration of
+  the collaboration, joined by its project entity, then folds back to the vault. Even then, repo
+  creation and pull requests run through generic gated git operations, not a repos-specific action.
+- The lean default is a bare peer folder with no tracking store and no repos-specific action, using
+  the generic git the core set up. Build the optional Signal store and gated actions only when "which
+  repos are stale" becomes a genuine recurring question the ad hoc answer cannot serve.
